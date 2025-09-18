@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conceptos de Redes y Networking - SENA</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="overlay">
+        <img src="img/LOGO_SENA.jpg" alt="Logo SENA" class="logo">
+        <h1>Conceptos de Redes y Networking</h1>
+        <h2>Fase de Implantación de Infraestructura Tecnológica</h2>
+        <div class="author">
+            <img src="img/Jhon_Mejia.jpg" alt="Jhon Mejia" class="foto">
+            <p><strong>Autor:</strong> Jhon Jairo Mejia Avila<br>Aprendiz de Analisis y Desarrollo de Software (2885525)- SENA 2025</p>
+        </div>
+    </div>
+</header>
+
+<main>
+    <nav class="toc">
+        <h3>🚀 Índice de Contenido</h3>
+        <ul>
+            <li><a href="#intro">Introducción</a></li>
+            <li><a href="#sistema-operativo">Selección del Sistema Operativo</a></li>
+            <li><a href="#organizaciones">Organizaciones de Estándares</a></li>
+            <li><a href="#protocolos">Familias de Protocolos</a></li>
+            <li><a href="#protocolos-detalle">Modelos OSI y TCP/IP</a></li>
+            <li><a href="#medios">Medios de Transmisión</a></li>
+            <li><a href="#sis-fp">Impacto en la Aplicación SIS-FP</a></li>
+        </ul>
+    </nav>
+
+    <section id="intro">
+        <h2>Introducción</h2>
+        <p>El alistamiento de infraestructura tecnológica en la fase de implantación requiere comprender
+            los fundamentos de redes y networking. Estos conceptos garantizan la disponibilidad,
+            confiabilidad y seguridad de las aplicaciones que soportan los procesos productivos, como el
+            sistema SIS-FP en el contexto portuario.</p>
+    </section>
+
+    <section id="sistema-operativo">
+        <h2>💻 Selección del Sistema Operativo</h2>
+        <p>Para la infraestructura de red es fundamental elegir un sistema operativo que cumpla con:</p>
+        <ul>
+            <li>✔️ <strong>Estabilidad y seguridad:</strong> Capaz de manejar múltiples conexiones de red sin interrupciones.</li>
+            <li>🔌 <strong>Compatibilidad:</strong> Soporte completo para los protocolos TCP/IP, IPv4 e IPv6.</li>
+            <li>📈 <strong>Escalabilidad:</strong> Capacidad de crecer en usuarios y dispositivos sin perder rendimiento.</li>
+            <li>🔧 <strong>Herramientas de administración:</strong> SSH, RDP o interfaces gráficas para la gestión remota.</li>
+            <li>🛡️ <strong>Soporte y actualizaciones:</strong> Parches de seguridad continuos.</li>
+        </ul>
+        <p>Algunas opciones recomendadas incluyen <strong>Ubuntu Server</strong> y <strong>Windows Server</strong>.</p>
+        <p>🔗 Referencia: <a href="https://ubuntu.com/server" target="_blank">Ubuntu Server</a></p>
+    </section>
+
+    <section id="organizaciones">
+        <h2>🏛️ Organizaciones de Estándares en Redes</h2>
+        <ul>
+            <li><strong>IEEE:</strong> Desarrolla estándares como la familia IEEE 802 (Ethernet, Wi-Fi).
+                <a href="https://www.ieee.org/" target="_blank">Sitio oficial IEEE</a></li>
+            <li><strong>IETF:</strong> Crea y mantiene protocolos de Internet como TCP/IP, HTTP.
+                <a href="https://www.ietf.org/" target="_blank">Sitio oficial IETF</a></li>
+            <li><strong>ISO:</strong> Define modelos de referencia como el OSI.
+                <a href="https://www.iso.org/" target="_blank">Sitio oficial ISO</a></li>
+            <li><strong>ITU:</strong> Regula normas internacionales de telecomunicaciones.
+                <a href="https://www.itu.int/" target="_blank">Sitio oficial ITU</a></li>
+        </ul>
+    </section>
+
+    <section id="protocolos">
+        <h2>🌐 Familias de Protocolos de Transmisión y Recepción de Datos</h2>
+        <p>Existen dos grandes familias, que sirven como base para la comunicación en red:</p>
+        <div class="protocol-container">
+            <div class="protocol-item">
+                <h3>Modelo OSI</h3>
+                <p>Marco teórico de 7 capas que guía el diseño de redes y facilita el diagnóstico de problemas.</p>
+                <img src="img/diagrama_modelo_osi.jpg" alt="Diagrama del modelo OSI" class="diagram">
+            </div>
+            <div class="protocol-item">
+                <h3>TCP/IP</h3>
+                <p>Base de Internet, garantiza transmisión confiable y direccionamiento de paquetes. Se utiliza en la práctica diaria.</p>
+                <img src="img/diagrama_modelo_TCP_IP.jpg" alt="Diagrama del modelo TCP/IP" class="diagram">
+            </div>
+        </div>
+    </section>
+
+    <section id="protocolos-detalle">
+        <h2>📊 Comparación y Capas: OSI vs. TCP/IP</h2>
+        <p>Aunque ambos modelos tienen propósitos similares, su estructura y uso difieren:</p>
+        
+        <h3>Modelo OSI (7 Capas)</h3>
+        <ul>
+            <li><strong>Capa 7 - Aplicación:</strong> Proporciona la interfaz para los usuarios (ej. HTTP, SMTP).</li>
+            <li><strong>Capa 6 - Presentación:</strong> Traduce el formato de los datos (ej. encriptación).</li>
+            <li><strong>Capa 5 - Sesión:</strong> Establece y finaliza la conexión entre aplicaciones.</li>
+            <li><strong>Capa 4 - Transporte:</strong> Asegura la transmisión completa de datos (TCP, UDP).</li>
+            <li><strong>Capa 3 - Red:</strong> Direccionamiento lógico de datos (IP).</li>
+            <li><strong>Capa 2 - Enlace de Datos:</strong> Envío de datos a través de la red local (MAC).</li>
+            <li><strong>Capa 1 - Física:</strong> Transmisión de bits a través del medio físico (cables, Wi-Fi).</li>
+        </ul>
+        
+        <h3>Modelo TCP/IP (4 Capas)</h3>
+        <p>Un modelo más conciso que se basa en la práctica, fusionando algunas capas del OSI.</p>
+        <ul>
+            <li><strong>Capa 4 - Aplicación:</strong> Combina las capas 5, 6 y 7 de OSI. Incluye protocolos como HTTP, FTP, SMTP.</li>
+            <li><strong>Capa 3 - Transporte:</strong> Similar a la capa de transporte de OSI. Protocolos principales: TCP y UDP.</li>
+            <li><strong>Capa 2 - Internet:</strong> Equivalente a la capa de red de OSI. Protocolo principal: IP.</li>
+            <li><strong>Capa 1 - Acceso a la Red:</strong> Combina las capas 1 y 2 de OSI. Incluye protocolos de Ethernet y Wi-Fi.</li>
+        </ul>
+    </section>
+
+    <section id="medios">
+        <h2>📡 Medios de Transmisión</h2>
+        <p>Son los canales físicos o inalámbricos por los que viajan los datos.</p>
+        <h3>👉 Guiados</h3>
+        <p>Utilizan cables físicos como coaxial, par trenzado (UTP/STP) y fibra óptica, que proporcionan alta velocidad y menor interferencia.</p>
+        <img src="img/tipos_cable.jpg" alt="Tipos de cables de red: coaxial, par trenzado y fibra óptica" class="img-content">
+        <h3>👉 No guiados</h3>
+        <p>Utilizan el aire como medio de transmisión, como Wi-Fi, microondas o enlaces satelitales.</p>
+        <img src="img/transmision_inalambrica.jpg" alt="Transmisión inalámbrica: Wi-Fi y satélite" class="img-content">
+        <p>🔗 Referencia: <a href="https://es.wikipedia.org/wiki/Medio_de_transmisi%C3%B3n" target="_blank">Wikipedia - Medios de transmisión</a></p>
+    </section>
+
+    <section id="sis-fp">
+        <h2>🔒 Impacto en la Aplicación SIS-FP</h2>
+        <p>El <strong>Sistema de Información de Seguridad Física Portuaria (SIS-FP)</strong> se ve
+            fortalecido gracias a estos conceptos de redes:</p>
+        <ul>
+            <li><strong>Elección de un sistema operativo estable:</strong> Garantiza disponibilidad continua y seguridad en la gestión de datos de acceso portuario.</li>
+            <li><strong>Protocolos TCP/IP:</strong> Aseguran la transmisión confiable y en tiempo real de la información entre usuarios y servidores.</li>
+            <li><strong>Estándares de redes (IEEE, IETF):</strong> Permiten la interoperabilidad de equipos de distintos fabricantes y facilitan la escalabilidad del sistema.</li>
+            <li><strong>Medios de transmisión de alta capacidad:</strong> La fibra óptica, por ejemplo, permite transmitir video de seguridad en tiempo real con baja latencia.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Jhon Mejia - Aprendiz SENA | <a href="https://www.sena.edu.co" target="_blank">www.sena.edu.co</a></p>
+</footer>
+
+</body>
+</html>
