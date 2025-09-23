@@ -28,7 +28,7 @@ El repositorio contiene los siguientes archivos principales:
 
 Puedes visualizar la página publicada en GitHub Pages en el siguiente enlace:
 
-👉 **[Ver Landing Page en GitHub Pages](https://JJMEJIAAVILA.github.io/landing-sena-networking/)**
+👉 [![Ver Landing Page](https://img.shields.io/badge/🌐%20Ver%20Landing%20Page-Click%20Here-blue?style=for-the-badge)](https://68d1ea47104ecb82a3b78a4d--graceful-longma-45a174.netlify.app/)
 
 ---
 
